@@ -16,6 +16,8 @@
 - 🚀 **Main Entry Point (نقطة تشغيل النظام):** [main.py](./main.py)
 - 🧠 **AI Engine (محرك البحث والـ PIMC):** [ai/minimax.py](./ai/minimax.py) • [ai/evaluation.py](./ai/evaluation.py) • [ai/difficulty.py](./ai/difficulty.py)
 - 🧪 **Tests & Benchmarks (الاختبارات وقياس الأداء):** [tests/test_rules.py](./tests/test_rules.py) • [tests/test_minimax.py](./tests/test_minimax.py) • [tests/benchmark.py](./tests/benchmark.py)
+- 📄 **Project Summary PDF (ملخص المشروع):** [Domino.pdf](./docs/Domino.pdf)
+- 📘 **Line-by-Line Arabic Code Guide (شرح الكود سطر سطر):** [شرح_Domino_سطر_سطر.pdf](./docs/شرح_Domino_سطر_سطر.pdf)
 
 ---
 
@@ -249,6 +251,9 @@ Domino/
 │   ├── __init__.py
 │   ├── cli.py              # Unicode terminal UI + menu/shorthand parser
 │   └── gui.py              # Green-felt Tkinter dominoes table (zero external deps)
+├── docs/
+│   ├── Domino.pdf          # ملخص فكرة المشروع والقواعد والذكاء الاصطناعي ومستويات الصعوبة (صفحتان)
+│   └── شرح_Domino_سطر_سطر.pdf  # شرح الكود كامل سطر سطر بالعامية المصرية (50 صفحة)
 ├── CONTRACT.md             # Shared module names & golden rules
 ├── main.py                 # Entry point: interface, mode & difficulty menus
 ├── .gitignore              # Ignores __pycache__, *.pyc, IDE folders
